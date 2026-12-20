@@ -1,14 +1,31 @@
+# Inera's FHIR repositories
 
+Inera's FHIR content is split into three layers, each with its own IGs:
 
-# Exampels of Inera's FHIR Repositories
+| Layer | What it describes | Repository | Implementation Guide (CI build) |
+|:---|:---|:---|:---|
+| **Service** | What an implementer of a service needs: supported profiles, mapping to service contracts, how the service applies the regulatory framework | [1177-on-FHIR](https://github.com/Inera-AB/1177-on-fhir) | [CI build](https://inera-ab.github.io/1177-on-fhir/) |
+| | | [Formulärtjänsten](https://github.com/Inera-AB/ig-formular-r5) | [CI build](https://inera-ab.github.io/ig-formular-r5/) |
+| **Clinical domain** | Clinical profiles and mapping to the information model | [JoL-on-FHIR](https://github.com/Inera-AB/jol-on-fhir) | [CI build](https://inera-ab.github.io/jol-on-fhir/) |
+| **Common** | Base data (Patient, Practitioner, PractitionerRole, Organization, HealthcareService) | [Inera Core](https://github.com/Inera-AB/inera-core) | [CI build](https://inera-ab.github.io/inera-core/) |
 
+Cross-cutting components such as federation, block control and common API patterns are described once on the [landing page](https://github.com/Inera-AB/Inera-FHIR-landingpage) at [fhir.inera.se](https://fhir.inera.se).
 
-|GitHub Repository|Implentation Guide (CI Build)|Released version(s)|
-|:---|:---|:---|
-| [Inera FHIR Landingpage](https://github.com/Inera-AB/Inera-FHIR-landingpage)| [N/A| [fhir.inera.se](https://fhir.inera.se)|
-| [Inera FHIR CareTeam](https://github.com/Inera-AB/FastaKontakter)| [Inera FHIR CareTeam](https://Inera-AB.github.io/FastaKontakter)| - |
-| [Inera FHIR Forms](https://github.com/Inera-AB/abc)| [Inera FHIR Forms](https://Inera-AB.github.io/abc/)| - |
-| [Inera EHDS](https://github.com/Inera-AB/EHDS-TK)| [Inera EHDS](https://Inera-AB.github.io/EHDS-TK/)| - |
+## Two examples
+
+**Formulärtjänsten: an Inera API.** Inera runs the service and exposes a FHIR API that care systems connect to. The IG describes the API: form templates (`Questionnaire`), form requests (`ServiceRequest`) and form responses (`QuestionnaireResponse`). It replaces the service contract `infrastructure:eservicesupply:forminteraction`.
+
+**1177-on-FHIR: a FHIR consumer.** 1177 consumes information that care systems provide through their own FHIR APIs. The IG tells those producers which profiles 1177 supports, picked from JoL-on-FHIR and Inera Core, and how 1177 applies the regulatory framework. The first information set is fasta kontakter, which replaces the service contract `GetCareManagers`.
+
+## Other repositories
+
+| Repository | What it is |
+|:---|:---|
+| [Inera-FHIR-landingpage](https://github.com/Inera-AB/Inera-FHIR-landingpage) | Source for [fhir.inera.se](https://fhir.inera.se) |
+| [EI-on-FHIR](https://github.com/Inera-AB/EI-on-FHIR) | FHIR pointer API on top of the engagement index (support service) |
+| [EHDS-TK](https://github.com/Inera-AB/EHDS-TK) | Inera EHDS |
+| [IneraFHIRTemplate](https://github.com/Inera-AB/IneraFHIRTemplate) | Template that every IG repository is created from |
+| [fhir-ig-workflows](https://github.com/Inera-AB/fhir-ig-workflows) | Shared build and release workflows |
 
 ## How an IG gets published
 
