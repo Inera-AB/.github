@@ -9,7 +9,7 @@ The content is split into three layers. An IG only describes what belongs to its
 | Layer | What it describes | Repository | Implementation Guide (CI build) |
 |:---|:---|:---|:---|
 | **Service** | What an implementer of a service needs: supported profiles, mapping to the service contracts it replaces, and how the service applies the regulatory framework | [1177-on-FHIR](https://github.com/Inera-AB/1177-on-fhir) | [CI build](https://inera-ab.github.io/1177-on-fhir/) |
-| | | [Formulärtjänsten](https://github.com/Inera-AB/ig-formular-r5) | [CI build](https://inera-ab.github.io/ig-formular-r5/) |
+| **Service** | 1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide | [Formulärtjänsten](https://github.com/Inera-AB/ig-formular-r5) | [CI build](https://inera-ab.github.io/ig-formular-r5/) |
 | **Clinical domain** | Clinical profiles and mapping to the information model | [JoL-on-FHIR](https://github.com/Inera-AB/jol-on-fhir) | [CI build](https://inera-ab.github.io/jol-on-fhir/) |
 | **Common** | Base data: Patient, Practitioner, PractitionerRole, Organization, HealthcareService | [Inera Core](https://github.com/Inera-AB/inera-core) | [CI build](https://inera-ab.github.io/inera-core/) |
 | | Regulatory layer for PDL and SVOD: Provenance, meta and log | [Inera PDL och SVOD](https://github.com/Inera-AB/inera-pdl-svod) | [CI build](https://inera-ab.github.io/inera-pdl-svod/) |
