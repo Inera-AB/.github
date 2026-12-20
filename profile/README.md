@@ -36,7 +36,7 @@ Inera runs the service and exposes a FHIR API that care systems connect to. Care
 
 | Layer | What 1177 uses for a fast vårdkontakt |
 |:---|:---|
-| Clinical content ([JoL-on-FHIR](https://github.com/Inera-AB/jol-on-fhir)) | `CareTeam` (profile `RIVCareManager`): `identifier` for the record's id, `subject` for the patient, `category` = `fast-kontakt`, `participant.role` = fast vårdkontakt, `participant.member` → `PractitionerRole` with position and unit |
+| Clinical content ([JoL-on-FHIR](https://github.com/Inera-AB/jol-on-fhir)) | `CareTeam` (profile `IneraCareManager`): `identifier` for the record's id, `subject` for the patient, `category` = `fast-kontakt`, `participant.role` = fast vårdkontakt, `participant.member` → `PractitionerRole` with position and unit |
 | Base data ([Inera Core](https://github.com/Inera-AB/inera-core)) | `Patient`, `PractitionerRole`, `Practitioner`, `Organization` with personnummer and HSA-id |
 | Regulatory layer ([Inera PDL och SVOD](https://github.com/Inera-AB/inera-pdl-svod)) | `meta.source` = the source system's `Endpoint` in the service catalogue; `meta.security` = `NOPAT` if the record must not be shown to the patient; a `Provenance` "delivery note" with `target` = the `CareTeam`, `custodian` = the care unit (HSA-id) and `onBehalfOf` = the care provider (HSA-id) |
 
