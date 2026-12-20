@@ -8,6 +8,7 @@ Inera's FHIR content is split into three layers, each with its own IGs:
 | | | [Formulärtjänsten](https://github.com/Inera-AB/ig-formular-r5) | [CI build](https://inera-ab.github.io/ig-formular-r5/) |
 | **Clinical domain** | Clinical profiles and mapping to the information model | [JoL-on-FHIR](https://github.com/Inera-AB/jol-on-fhir) | [CI build](https://inera-ab.github.io/jol-on-fhir/) |
 | **Common** | Base data (Patient, Practitioner, PractitionerRole, Organization, HealthcareService) | [Inera Core](https://github.com/Inera-AB/inera-core) | [CI build](https://inera-ab.github.io/inera-core/) |
+| | Regulatory layer for PDL and SVOD (Provenance, meta, log) | [Inera PDL och SVOD](https://github.com/Inera-AB/inera-pdl-svod) | [CI build](https://inera-ab.github.io/inera-pdl-svod/) |
 
 Cross-cutting components such as federation, block control and common API patterns are described once on the [landing page](https://github.com/Inera-AB/Inera-FHIR-landingpage) at [fhir.inera.se](https://fhir.inera.se).
 
